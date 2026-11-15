@@ -42,7 +42,7 @@ ContentForgeIlias provides the reusable bridge layer between ContentForge export
 ## Planned Namespace
 
 ```php
-namespace ContentForgeIlias;
+namespace Base3\ContentForgeIlias;
 ```
 
 Recommended class locations:
@@ -184,10 +184,10 @@ ContentForgeIlias should provide a minimal BASE3 plugin class:
 ```php
 <?php declare(strict_types=1);
 
-namespace ContentForgeIlias;
+namespace Base3\ContentForgeIlias;
 
-use Base3\Api\IContainer;
-use Base3\Api\IPlugin;
+use Base3\CoreFoundation\Api\IContainer;
+use Base3\CoreFoundation\Api\IPlugin;
 
 class ContentForgeIliasPlugin implements IPlugin {
 
@@ -227,17 +227,17 @@ Runtime assumptions:
 Move these classes out of `Base3IliasLab`:
 
 ```text
-Base3IliasLab\ContentForge\ContentForgeIliasFileExportTarget
-Base3IliasLab\ContentForge\ContentForgeIliasScormExportTarget
-Base3IliasLab\ContentForge\ContentForgeIliasReturningFileProcessor
+Base3\Base3IliasLab\Base3\ContentForge\ContentForgeIliasFileExportTarget
+Base3\Base3IliasLab\Base3\ContentForge\ContentForgeIliasScormExportTarget
+Base3\Base3IliasLab\Base3\ContentForge\ContentForgeIliasReturningFileProcessor
 ```
 
 into:
 
 ```text
-ContentForgeIlias\ExportTarget\ContentForgeIliasFileExportTarget
-ContentForgeIlias\ExportTarget\ContentForgeIliasScormExportTarget
-ContentForgeIlias\ExportTarget\ContentForgeIliasReturningFileProcessor
+Base3\ContentForgeIlias\ExportTarget\ContentForgeIliasFileExportTarget
+Base3\ContentForgeIlias\ExportTarget\ContentForgeIliasScormExportTarget
+Base3\ContentForgeIlias\ExportTarget\ContentForgeIliasReturningFileProcessor
 ```
 
 The technical names should remain stable:

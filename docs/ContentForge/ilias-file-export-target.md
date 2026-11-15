@@ -2,7 +2,7 @@
 
 Version: 0.1.4
 
-`Base3IliasLab\ContentForge\ContentForgeIliasFileExportTarget` creates native ILIAS file objects from ContentForge exports.
+`Base3\Base3IliasLab\Base3\ContentForge\ContentForgeIliasFileExportTarget` creates native ILIAS file objects from ContentForge exports.
 
 ## Why it lives in Base3IliasLab
 

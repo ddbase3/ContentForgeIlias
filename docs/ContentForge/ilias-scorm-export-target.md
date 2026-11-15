@@ -2,7 +2,7 @@
 
 Version: 0.1.4
 
-`Base3IliasLab\ContentForge\ContentForgeIliasScormExportTarget` integrates generated ContentForge SCORM packages into the ILIAS repository as native SCORM learning modules.
+`Base3\Base3IliasLab\Base3\ContentForge\ContentForgeIliasScormExportTarget` integrates generated ContentForge SCORM packages into the ILIAS repository as native SCORM learning modules.
 
 ## Technical name
 

@@ -1,7 +1,7 @@
 {
 	"manifestVersion": 1,
 	"name": "ContentForgeIlias",
-	"namespace": "ContentForgeIlias",
+	"namespace": "Base3\\ContentForgeIlias",
 	"version": "4.1.0",
 	"description": "ILIAS-specific export targets and placement integration for ContentForge.",
 	"license": "GPL-3.0-or-later",

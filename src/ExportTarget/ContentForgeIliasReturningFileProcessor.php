@@ -1,6 +1,6 @@
 <?php declare(strict_types=1);
 
-namespace ContentForgeIlias\ExportTarget;
+namespace Base3\ContentForgeIlias\ExportTarget;
 
 use ILIAS\ResourceStorage\Identification\ResourceIdentification;
 

@@ -8,7 +8,7 @@ Expected lookup behaviour:
 
 ```php
 $classmap->getInstanceByInterfaceName(
-	ContentForge\Api\IContentForgeExportTarget::class,
+	Base3\ContentForge\Api\IContentForgeExportTarget::class,
 	'contentforgeiliasfileexporttarget'
 );
 ```

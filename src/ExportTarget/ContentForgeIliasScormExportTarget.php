@@ -1,13 +1,13 @@
 <?php declare(strict_types=1);
 
-namespace ContentForgeIlias\ExportTarget;
+namespace Base3\ContentForgeIlias\ExportTarget;
 
-use ContentForge\Api\IContentForgeExportTarget;
-use ContentForge\Model\ContentForgeDeliveredExport;
-use ContentForge\Model\ContentForgeExportRequest;
-use ContentForge\Model\ContentForgeExportResult;
-use ContentForge\Model\ContentForgeProject;
-use ContentForge\Model\ContentForgeWorkflowContext;
+use Base3\ContentForge\Api\IContentForgeExportTarget;
+use Base3\ContentForge\Model\ContentForgeDeliveredExport;
+use Base3\ContentForge\Model\ContentForgeExportRequest;
+use Base3\ContentForge\Model\ContentForgeExportResult;
+use Base3\ContentForge\Model\ContentForgeProject;
+use Base3\ContentForge\Model\ContentForgeWorkflowContext;
 
 /**
  * Places a generated ContentForge SCORM 1.2 export as a native ILIAS SCORM object.
