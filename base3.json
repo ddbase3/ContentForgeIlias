@@ -2,7 +2,7 @@
 	"manifestVersion": 1,
 	"name": "ContentForgeIlias",
 	"namespace": "Base3\\ContentForgeIlias",
-	"version": "4.1.0",
+	"version": "5.0.0",
 	"description": "ILIAS-specific export targets and placement integration for ContentForge.",
 	"license": "GPL-3.0-or-later",
 	"maintainers": [
@@ -14,8 +14,8 @@
 	],
 	"repository": "https://github.com/ddbase3/ContentForgeIlias",
 	"dependencies": {
-		"Base3Framework": ">=4.10.0",
-		"Base3Ilias": ">=4.21.0",
-		"ContentForge": ">=4.2.0"
+		"Base3Framework": ">=5.0.0",
+		"Base3Ilias": ">=5.0.0",
+		"ContentForge": ">=5.0.0"
 	}
 }
